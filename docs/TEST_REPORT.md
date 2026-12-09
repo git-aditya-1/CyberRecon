@@ -1,5 +1,11 @@
 # Test Report
 
+## README verification
+
+On 9 December 2026, a second run passed 21 pytest cases, one Vitest smoke test, the Vite production build, and Python syntax compilation. A live assessment submitted through the Vite API proxy completed against the controlled lab and generated both report formats. Both download routes responded successfully through the proxy. The bundle-size warning persisted. The audit result below is from the original dependency install.
+
+## Original verification
+
 Verified on Windows 11 with Python 3.13.5 and Node 22.19.0 on 9 December 2026 (Asia/Calcutta).
 
 | Check | Actual result |
