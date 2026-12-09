@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+reference/
+instance/
+artifacts/
+frontend/node_modules/
+frontend/dist/
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.crt
+reports/
+logs/
+.test-tmp/
